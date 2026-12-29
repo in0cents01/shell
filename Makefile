@@ -3,6 +3,7 @@ CFLAGS  ?= -O2 -std=c11 -Wall -Wextra
 CPPFLAGS += -D_GNU_SOURCE
 PREFIX  ?= /usr/local
 
+
 SOURCES := $(wildcard src/*.c)
 HEADERS := $(wildcard src/*.h)
 
