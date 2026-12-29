@@ -2,7 +2,7 @@
 
 A small shell written in C.
 
-![Shell project](assets/test.png)
+![Shell project](assets/test.gif)
 
 ## Build and run
 
